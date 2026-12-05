@@ -1,5 +1,9 @@
 # Shoulder joint firmware
 
+<img src="media/joint-dial.gif" width="300" alt="Dial indicator repeatability test on the shoulder joint">
+
+Repeatability test with a dial indicator: the joint comes back to within 0.22 mm.
+
 Firmware for the cable-driven shoulder joint I built: an ESP32 drives the motor through a BTS7960 H-bridge, reads the joint angle from an AS5600 magnetic encoder, and runs closed-loop position control. It hosts its own Wi-Fi hotspot and a control page with manual, target-angle and sweep modes. More about the joint on [rhettbrewer.dev](https://rhettbrewer.dev).
 
 Built with PlatformIO (`pio run -t upload`).
